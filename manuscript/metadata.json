@@ -1,0 +1,23 @@
+{
+  "id": "sushkov-2026-kp-multiplicativity-necessity",
+  "revision": 1,
+  "problem_ids": [
+    "sushkov-2026-kp-multiplicativity-necessity"
+  ],
+  "topic": "Sushkov’s first open problem on KP tau functions of weighted class sums",
+  "title": "Solving Sushkov's KP coefficient problem beyond the one-row family of Chmutov, Kazarian and Lando",
+  "creators": [
+    {
+      "name": "Haobo Ma",
+      "affiliation": "ChronoAI Pte Ltd, Singapore"
+    },
+    {
+      "name": "Wenlin Zhang",
+      "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore"
+    }
+  ],
+  "abstract": "We answer Sushkov’s open problem 1 (arXiv:2611.02795v1, §6, p. 29) by extending the one-row result of Chmutov, Kazarian and Lando (2018, Proposition 4.3) to a criterion for arbitrary class coefficients. Multiplicativity is unnecessary, as 1+t₁ shows. For normalized inputs with H(0) ≠ 0, the first content zero in each direction sets a bound on the diagram, infinite if no zero occurs. Inside the resulting rectangle, hook coordinates of the character transform determine all other coordinates by Giambelli determinants. Outside it there are no constraints. Plücker relations give a test even when the constant term vanishes.",
+  "summary": "For Sushkov’s class sums, every normalized input gives a KP tau function exactly when at least one of H(−1/N), H(0) and H(1/N) vanishes. Otherwise the first possible obstruction occurs at the partition (2,2).",
+  "license": "cc-by-4.0",
+  "evidence_url": "https://github.com/the-omega-institute/trureturing/blob/08c4ab6859286ebbfd9c7da5ae2a860fbf4b0b36/D5/S3/Combinatorics/PerfectMatchings/SushkovKPMultiplicativityRefutation.lean"
+}

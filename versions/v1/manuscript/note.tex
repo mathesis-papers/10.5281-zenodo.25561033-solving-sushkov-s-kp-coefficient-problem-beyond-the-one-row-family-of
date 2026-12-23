@@ -1,0 +1,352 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Solving Sushkov's KP coefficient problem beyond the one-row family of Chmutov, Kazarian and Lando},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={KP tau functions; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Solving Sushkov's KP coefficient problem beyond the\\ one-row family of Chmutov, Kazarian and Lando}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{22 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We answer Sushkov's open problem~1 (arXiv:2611.02795v1, \S6, p.~29)
+by extending the one-row result of Chmutov, Kazarian and Lando (2018,
+Proposition~4.3) to a criterion for arbitrary class coefficients.
+Multiplicativity is unnecessary, as $1+t_1$ shows.
+For normalized inputs with $H(0)\ne0$, the first content zero in each direction
+sets a bound on the diagram, infinite if no zero occurs. Inside the resulting rectangle, hook
+coordinates of the character transform determine all other coordinates
+by Giambelli determinants. Outside it there are no constraints.
+Pl\"ucker relations give a test even when the constant term vanishes.
+\end{abstract}
+
+\section{The question and an example}
+Under \emph{Open problems} Sushkov writes \cite[\S6, item~1, p.~29]{S}
+\begin{quote}
+For which coefficients $a_\nu$, not necessarily multiplicative, is
+$\operatorname{ch}[(6.1)]$ a tau function of the KP hierarchy in $u$?
+Multiplicativity of $a_\nu$ is sufficient, but we do not know whether it is necessary.
+\end{quote}
+Multiplicativity is unnecessary. For fixed inputs, the KP property
+depends on the weight only through its zeros at the scaled contents.
+
+For a partition $\nu$ of $n$, let $C_\nu$ be the sum of the permutations of cycle type $\nu$ in $\mathbb C[S_n]$.
+Sushkov's element \cite[\S2.1, p.~8, and (6.1), p.~28]{S} has degree-$n$ part
+\[
+ X_n=\left(\prod_{i=1}^n H(J_i/N)\right)\sum_{\nu\vdash n}a_\nu C_\nu,
+ \qquad J_i=\sum_{1\le k<i}(k\,i).
+\]
+Here $N$ is a positive integer and $H$ is rational with no poles on
+$N^{-1}\mathbb Z$. Work degreewise with complex coefficients. Take $a_\varnothing=1$ and empty products equal to one.
+Multiplicativity means $a_\nu=\prod_i x_{\nu_i}$ for a single complex
+sequence $(x_j)_{j\ge1}$, counting repeated parts.
+
+Sushkov writes $p_j(u)=u_j$ \cite[(1.14), p.~5]{S}.
+Set $u_j=jt_j$ for independent KP times. With $m_j$ parts of size $j$
+in $\nu$, the Frobenius map in \cite[(2.14)--(2.15), p.~12]{S} gives
+\[
+ \operatorname{ch}(C_\nu)=p_\nu/z_\nu,\qquad
+ p_\nu=\prod_i p_{\nu_i},\qquad z_\nu=\prod_{j\ge1}j^{m_j}m_j!.
+\]
+Put $\tau(t)=\sum_{n\ge0}\operatorname{ch}(X_n)$.
+For $H\equiv1$ and $N=1$, take $a_{(1)}=1$ and $a_\nu=0$ for $|\nu|\ge2$.
+Then $\tau(t)=1+t_1$.
+Multiplicativity would force $a_{(1,1)}=a_{(1)}^2=1$.
+
+We use the KP bilinear identity of Date, Jimbo, Kashiwara and Miwa
+\cite{D} in the convention of \cite[(2.2), p.~5]{T}. For independent times $t,s$ set
+$\xi(t,z)=\sum_{j\ge1}t_jz^j$ and $\delta(z)_j=z^{-j}/j$. The identity is
+\begin{equation}\label{kp}
+ [z^{-1}]\,e^{\xi(t-s,z)}\tau(t-\delta(z))\tau(s+\delta(z))=0.
+\end{equation}
+For $\tau=1+t_1$ the shifted product is
+\[
+ (1+t_1)(1+s_1)+(t_1-s_1)z^{-1}-z^{-2}.
+\]
+The first two terms of the exponential give $(t_1-s_1)-(t_1-s_1)=0$ in \eqref{kp}.
+
+Cafasso, du Crest de Villeneuve and Yang already display $1+t_1$
+in the $A_1$ case \cite[(4.1), p.~10]{C}. Here the point is the
+failure of the product rule for its input coefficients.
+
+\section{Which coefficients give KP?}
+
+Write $s_\lambda$ for a Schur function and $\chi^\lambda(\nu)$ for the
+irreducible character of $S_n$ indexed by $\lambda$ at cycle type $\nu$.
+For $\lambda\vdash n$ put
+\begin{equation}\label{trans}
+ b_\lambda=\sum_{\nu\vdash n}\frac{\chi^\lambda(\nu)}{z_\nu}a_\nu,
+ \qquad
+ a_\nu=\sum_{\lambda\vdash n}\chi^\lambda(\nu)b_\lambda .
+\end{equation}
+The inverse follows from character orthogonality. The Schur expansion is
+\begin{equation}\label{weights}
+ \tau=\sum_\lambda R_\lambda b_\lambda s_\lambda(u),\qquad
+ R_\lambda=\prod_{(i,j)\in\lambda}r_{j-i},\qquad r_k=H(k/N).
+\end{equation}
+Indeed, Sushkov's scalar in \cite[(6.2), p.~28]{S} is linear in the
+class coefficients, before any specialization of the second alphabet.
+The factor $n!/\dim\lambda$ there cancels the factor in
+\cite[(2.16), p.~12]{S}. For rational $H=P/Q$ in lowest terms,
+apply the content eigenvalue formula \cite[(2.11), p.~11]{S} to the
+products for $P$ and $Q$ separately. Every denominator eigenvalue is
+nonzero. This uses the Young--Jucys--Murphy spectrum
+\cite{J,M}, as described in \cite[Theorem~5.8, p.~22]{V}. Thus \eqref{weights} holds for arbitrary $a_\nu$.
+
+For a partition $\lambda$ with $d$ diagonal boxes, define the Frobenius arm and leg lengths
+$\alpha_i=\lambda_i-i$ and $\beta_i=\lambda'_i-i$ for $1\le i\le d$,
+where $\lambda'$ is the transpose. Write $(a\mid b)=(a+1,1^b)$
+for a hook. By the Giambelli criterion
+\cite[Corollary~2.1, (2.23), p.~14]{E} and \cite[(1.2), p.~1]{G},
+a formal Schur series with coefficients $q_\lambda$ and $q_\varnothing=1$
+is KP if and only if
+\begin{equation}\label{giam}
+ q_\lambda=\det(q_{(\alpha_i\mid\beta_j)})_{i,j=1}^d
+ \quad\text{for every }\lambda.
+\end{equation}
+Goulden and Jackson \cite[Theorem~2.2 and (17), p.~6]{F} factor
+content products out of Pl\"ucker relations for specialized Schur functions.
+For nonvanishing weights, Harnad and Orlov give the diagonal action
+on Schur coefficients and the hook factorization
+\cite[(3.16), p.~13, and Proposition~3.1, p.~16]{H}
+at charge zero. Here we factor directly in \eqref{giam} to identify
+which equations survive when weights vanish.
+
+\begin{theorem}\label{th}
+Fix an integer $N\ge1$, a rational function $H$ regular on
+$N^{-1}\mathbb Z=\{k/N:k\in\mathbb Z\}$, and complex class coefficients
+$a_\nu$ with $a_\varnothing=1$. For $\lambda\vdash n$, put
+$b_\lambda=\sum_{\nu\vdash n}\chi^\lambda(\nu)a_\nu/z_\nu$,
+using the irreducible character at cycle type $\nu$ and the centralizer
+order $z_\nu$. If $H(0)=0$, Sushkov's characteristic
+\eqref{weights} is $1$. Otherwise put
+\[
+ W=\min\{k\in\mathbb Z_{>0}:H(k/N)=0\},\qquad
+ L=\min\{k\in\mathbb Z_{>0}:H(-k/N)=0\},
+\]
+with $\min\varnothing=\infty$. The characteristic is a KP tau function
+if and only if, for each nonempty partition $\lambda$ with at most
+$L$ rows and at most $W$ columns,
+\[
+ b_\lambda=\det\bigl(b_{(\lambda_i-i\mid\lambda'_j-j)}\bigr)_{1\le i,j\le d},
+ \qquad d=\#\{i:\lambda_i\ge i\},
+\]
+where $\lambda'$ is the transpose and $(a\mid b)=(a+1,1^b)$.
+All hook coordinates and all coordinates outside this rectangle are free.
+\end{theorem}
+
+\begin{proof}
+Each nonempty diagram contains the box $(1,1)$ of content zero.
+Its first row and first column together attain every content from
+$1-\lambda'_1$ to $\lambda_1-1$, and no other content occurs.
+Thus when $r_0\ne0$, exactly the diagrams inside the rectangle have
+$R_\lambda\ne0$.
+
+Put $U_a=\prod_{k=0}^a r_k$ and $V_b=\prod_{k=1}^b r_{-k}$.
+The diagonal hooks partition the diagram. Hence
+\[
+ R_{(a\mid b)}=U_a V_b,\qquad
+ R_\lambda=\prod_{i=1}^d U_{\alpha_i} V_{\beta_i}.
+\]
+For $q_\lambda=R_\lambda b_\lambda$, taking $U_{\alpha_i}$ out of
+row $i$ and $V_{\beta_j}$ out of column $j$ gives
+\[
+ q_\lambda-\det(q_{(\alpha_i\mid\beta_j)})
+ =R_\lambda\bigl(b_\lambda-\det(b_{(\alpha_i\mid\beta_j)})\bigr).
+\]
+This identity also holds when a factor is zero. It proves both directions
+by \eqref{giam}. Inside the rectangle every hook on the right also fits.
+The equations for hooks are identities, and each remaining equation
+determines one coordinate. Equation~\eqref{trans} recovers the inputs.
+\end{proof}
+
+\section{Consequences and other constant terms}
+
+\begin{corollary}
+For an integer $N\ge1$ and $H$ rational without poles on $N^{-1}\mathbb Z$,
+Sushkov's construction gives a KP tau function for every normalized
+complex input ($a_\varnothing=1$) exactly when
+$H(-1/N)H(0)H(1/N)=0$.
+\end{corollary}
+\begin{proof}
+If a factor vanishes, every surviving nonempty diagram has at most
+one row or at most one column. All are hooks. Otherwise $(2,2)$ survives.
+Take $b_\varnothing=b_{(2,2)}=1$ and all other coordinates zero in
+\eqref{trans}. The determinant for $(2,2)$ vanishes, so KP fails.
+This is the smallest possible obstruction since any non-hook contains
+a $2$ by $2$ square.
+\end{proof}
+
+\begin{corollary}
+Let $N\ge1$ be an integer, let $H$ be rational without poles on
+$N^{-1}\mathbb Z$, and take $a_\nu=c_{|\nu|}$ for complex numbers
+$c_n$ with $c_0=1$. Sushkov's characteristic is a KP tau function.
+The inputs are multiplicative exactly when $c_n=c_1^n$ for all $n\ge1$.
+\end{corollary}
+\begin{proof}
+Orthogonality to the trivial character in \eqref{trans} leaves only
+$b_{(n)}=c_n$ in positive degree. A determinant of order at least two
+has a zero column since some leg is positive. Theorem~\ref{th} applies.
+The partition $(1^n)$ forces the displayed powers, and conversely
+the single-part values $c_1^j$ multiply to them.
+\end{proof}
+
+Thus $c_n=n+1$ gives nonzero coefficients in every class, with
+$c_2=3\ne4=c_1^2$. For general $c_n$ in Corollary~3 the output is
+$\sum_{n\ge0}d_n s_{(n)}$, where $s_{(0)}=1$ and
+$d_n=c_n\prod_{k=0}^{n-1}H(k/N)$.
+Chmutov, Kazarian and Lando \cite[Proposition~4.3, p.~17]{L}
+prove the KP property of any such formal one-row sum.
+Their Theorem~2.4 (p.~5) gives $d_n=2^{\binom n2}$, another example
+at $H\equiv1$ since $a_{(1,1)}=2\ne1=a_{(1)}^2$.
+For the finite case, take one variable in
+\cite[(3.12), Theorem~3.1(c), p.~9]{K} and extract $x^m$ from
+$(\sum_{n=0}^m d_n x^{m-n})\sum_{j\ge0}s_{(j)} x^j$.
+
+\paragraph{Formal weights.}
+Sushkov also uses formal inverses \cite[(2.4), p.~10]{S}.
+For fixed complex inputs with $a_\varnothing=1$, let $H$ be rational
+and regular at zero, and replace $1/N$ by an indeterminate $v$.
+If $H(0)=0$ the series is $1$. Otherwise the KP condition is exactly
+the unweighted one. Indeed, each coefficient of the bilinear residue
+is rational in $v$ and regular at zero. In time weight $d$, only pairs
+of degrees summing to $d+1$ contribute to \eqref{kp}, since $t_j,s_j$
+have weight $j$ and each shift of weight $j$ contributes $z^{-j}$.
+Outside a countable set of complex values of $v$, no $H(kv)$ has
+a pole or zero. The proof of Theorem~\ref{th} applies verbatim there
+with $r_k=H(kv)$ and both bounds infinite. Vanishing of all residue
+coefficients there is equivalent to their vanishing as rational functions,
+hence also as formal series at zero.
+
+\paragraph{A single equation in the class coefficients.}
+Take $N=1$ and $H(x)=1-x^2/4$. Then $L=W=2$, so the only
+non-hook in the rectangle is $(2,2)$. Its equation is
+\[
+ b_{(2,2)}=b_{(2,1)}b_{(1)}-b_{(2)}b_{(1,1)}.
+\]
+Writing $1^m$ for $m$ parts equal to one, the complete KP condition for
+$a_\varnothing=1$ is therefore
+\begin{equation}\label{square}
+ a_{(1^4)}+3a_{(2,2)}-4a_{(3,1)}
+ =4a_{(1)}(a_{(1^3)}-a_{(3)})-3(a_{(1^2)}^2-a_{(2)}^2).
+\end{equation}
+Indeed, $b_{(1)}=a_{(1)}$ and the trivial and sign characters of $S_2$
+give $2b_{(2)}=a_{(1^2)}+a_{(2)}$ and $2b_{(1,1)}=a_{(1^2)}-a_{(2)}$.
+For $S_3$ the permutation character on three letters minus the trivial
+character gives $3b_{(2,1)}=a_{(1^3)}-a_{(3)}$. The action of $S_4$
+on the three pairings of four letters induces all of $S_3$, since
+$(12)$ and $(23)$ induce distinct transpositions.
+Removing constants gives the irreducible two-dimensional representation
+of $S_3$ pulled back to $S_4$. This has index $(2,2)$, the unique
+partition of four with two standard tableaux.
+The identity and double transpositions fix all three pairings,
+a $3$-cycle fixes none, and transpositions and $4$-cycles fix one each.
+Thus \eqref{trans} gives $12b_{(2,2)}$ equal to the left side of \eqref{square}.
+
+\paragraph{Arbitrary constant term.}
+For fixed admissible $H,N$, a nonzero $a_\varnothing$ can be scaled to one. There is also an exact
+test that includes $a_\varnothing=0$. Keep $b_\lambda$ from
+\eqref{trans} where $R_\lambda\ne0$ and set the other entries to zero,
+calling the resulting array $B$. Then $\tau$ is a nonzero KP tau function
+exactly when $B\ne0$ and $B$ satisfies the ordinary Pl\"ucker relations.
+
+Indeed, use Sato's criterion \cite{SS} in the form
+\cite[Proposition~2.1, (2.4), p.~5]{G}. Index each coordinate by
+$M_\lambda=(\lambda_i-i)_{i\ge1}$, extending it by alternation
+(zero on repetitions). For strictly decreasing integer sequences
+$X=(x_i)$ and $Y=(y_i)$ eventually equal to $1-i$ and $-1-i$ respectively,
+the relations are
+\[
+ \sum_{i\ge1}(-1)^i B[X\setminus x_i]\,B[x_i,Y]=0.
+\]
+Here the first sequence omits $x_i$ and the second prepends it to $Y$.
+For large $i$, $x_i$ already occurs in $Y$, so the sum is finite. Replace every zero $r_k$ by one to
+obtain $\rho_k$, and choose $f(0)=1$ and $f(k)/f(k-1)=\rho_k$ on
+$\mathbb Z$. Writing $q_\lambda$ for the Schur coefficients of $\tau$, telescoping along rows gives
+$q_\lambda=R_\lambda b_\lambda=B_\lambda\prod_{i\ge1}
+ f(\lambda_i-i)/f(-i)$.
+Take $m$ past all contributing indices and both tail thresholds.
+Truncating each product at $m$ loses only factors of one.
+The indices in the two numerators together are $x_1,\ldots,x_{m+1}$
+and $y_1,\ldots,y_{m-1}$, counted with multiplicity. Thus replacing $B$ by $q$ multiplies the relation by one common nonzero scalar. Also $q=0$ exactly when $B=0$.
+
+This settles item~1. We leave aside whether the construction can
+produce tau functions outside the 2D Toda class and which central
+elements arise from unitary-invariant matrix ensembles
+\cite[items~2 and~3, p.~29]{S}.
+
+\paragraph{Verification.}
+In the \href{https://github.com/the-omega-institute/trureturing/blob/08c4ab6859286ebbfd9c7da5ae2a860fbf4b0b36/D5/S3/Combinatorics/PerfectMatchings/SushkovKPMultiplicativityRefutation.lean}{Lean source for the affine example},
+\texttt{result} negates the necessity implication at $H\equiv1$, $N=1$.
+Its proof verifies \eqref{kp} in every weight and the obstruction at $(1,1)$.
+The character calculation, Theorem~\ref{th} and all of
+Section~3 have written proofs.
+The accompanying symbolic calculation checks the residue for a
+general normalized expansion in a $2$ by $2$ square and the content
+factorization for shapes in a $3$ by $3$ square.
+
+\clearpage
+\begin{thebibliography}{99}
+\bibitem{C} M. Cafasso, A. du Crest de Villeneuve and D. Yang,
+\href{https://doi.org/10.3842/SIGMA.2018.104}{Drinfeld--Sokolov Hierarchies, Tau Functions, and Generalized Schur Polynomials},
+SIGMA \textbf{14} (2018), 104.
+\bibitem{L} S. Chmutov, M. Kazarian and S. Lando,
+\href{https://arxiv.org/abs/1803.09800v2}{Polynomial graph invariants and the KP hierarchy},
+arXiv:1803.09800v2 (2018).
+\bibitem{D} E. Date, M. Jimbo, M. Kashiwara and T. Miwa,
+\href{https://doi.org/10.1143/JPSJ.50.3806}{Operator Approach to the Kadomtsev-Petviashvili Equation--Transformation Groups for Soliton Equations III--},
+J. Phys. Soc. Japan \textbf{50} (1981), 3806--3812.
+\bibitem{E} V. Enolski and J. Harnad,
+\href{https://arxiv.org/abs/1012.3152v1}{Schur function expansions of KP tau functions associated to algebraic curves},
+arXiv:1012.3152v1 (2010).
+\bibitem{F} I. P. Goulden and D. M. Jackson,
+\href{https://arxiv.org/abs/0803.3980v1}{The KP hierarchy, branched covers, and triangulations},
+arXiv:0803.3980v1 (2008).
+\bibitem{H} J. Harnad and A. Yu. Orlov,
+\href{https://arxiv.org/abs/0901.0323v5}{Convolution symmetries of integrable hierarchies, matrix models and $\tau$-functions},
+arXiv:0901.0323v5 (2012).
+\bibitem{J} A.-A. A. Jucys,
+\href{https://doi.org/10.1016/0034-4877(74)90019-6}{Symmetric polynomials and the center of the symmetric group ring},
+Rep. Math. Phys. \textbf{5} (1974), 107--112.
+\bibitem{K} V. G. Kac, N. Rozhkovskaya and J. van de Leur,
+\href{https://arxiv.org/abs/2005.02665v2}{Polynomial Tau-functions of the KP, BKP, and the $s$-Component KP Hierarchies},
+arXiv:2005.02665v2 (2020).
+\bibitem{M} G. E. Murphy,
+\href{https://doi.org/10.1016/0021-8693(81)90205-2}{A new construction of Young's seminormal representation of the symmetric groups},
+J. Algebra \textbf{69} (1981), 287--297.
+\bibitem{G} A. Nakayashiki, S. Okada and Y. Shigyo,
+\href{https://arxiv.org/abs/1704.03659v1}{On the Expansion Coefficients of KP Tau Function},
+arXiv:1704.03659v1 (2017).
+\bibitem{SS} M. Sato and Y. Sato,
+\href{https://zbmath.org/3838989}{Soliton equations as dynamical systems on infinite dimensional Grassmann manifold},
+North-Holland Math. Stud. \textbf{81} (1983), 259--271.
+\bibitem{S} M. Sushkov,
+\href{https://arxiv.org/abs/2611.02795v1}{Correlators of the Jacobi Unitary Ensemble on a General Interval and Hurwitz Numbers},
+arXiv:2611.02795v1 (2026).
+\bibitem{T} K. Takasaki,
+\href{https://arxiv.org/abs/0710.5356v4}{Differential Fay identities and auxiliary linear problem of integrable hierarchies},
+arXiv:0710.5356v4 (2008).
+\bibitem{V} A. M. Vershik and A. Yu. Okounkov,
+\href{https://arxiv.org/abs/math/0503040v3}{A new approach to the representation theory of the symmetric groups. II},
+arXiv:math/0503040v3 (2005).
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under \href{https://creativecommons.org/licenses/by/4.0/}{Creative Commons Attribution 4.0 International (CC BY 4.0)}.
+\end{document}

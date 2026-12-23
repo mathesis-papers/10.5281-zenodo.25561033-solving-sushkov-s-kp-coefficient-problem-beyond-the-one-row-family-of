@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 84835,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "b04ac40a6105159c2fbdb29d95e1c7d6cfa131930f4badea1573c76c2c26ca94",
+      "sha256": "b04ac40a6105159c2fbdb29d95e1c7d6cfa131930f4badea1573c76c2c26ca94"
+    },
+    "source": {
+      "bytes": 10981,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "da69ad75118fdace446c2450ec52a3ad71e167759ebd25082bb90e2ddc088aa2",
+      "sha256": "da69ad75118fdace446c2450ec52a3ad71e167759ebd25082bb90e2ddc088aa2"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We answer Sushkov’s open problem 1 (arXiv:2611.02795v1, §6, p. 29) by extending the one-row result of Chmutov, Kazarian and Lando (2018, Proposition 4.3) to a criterion for arbitrary class coefficients. Multiplicativity is unnecessary, as 1+t₁ shows. For normalized inputs with H(0) ≠ 0, the first content zero in each direction sets a bound on the diagram, infinite if no zero occurs. Inside the resulting rectangle, hook coordinates of the character transform determine all other coordinates by Giambelli determinants. Outside it there are no constraints. Plücker relations give a test even when the constant term vanishes.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 1,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "08c4ab6859286ebbfd9c7da5ae2a860fbf4b0b36",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/08c4ab6859286ebbfd9c7da5ae2a860fbf4b0b36/D5/S3/Combinatorics/PerfectMatchings/SushkovKPMultiplicativityRefutation.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 84835,
+      "sha256": "b04ac40a6105159c2fbdb29d95e1c7d6cfa131930f4badea1573c76c2c26ca94",
+      "url": "/api/v1/collected-papers/sushkov-2026-kp-multiplicativity-necessity/files/pdf?version=1"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-23T10:07:12.616189504Z",
+    "record": "sushkov-2026-kp-multiplicativity-necessity",
+    "repository_name": "10.5281-zenodo.25561033-solving-sushkov-s-kp-coefficient-problem-beyond-the-one-row-family-of",
+    "source": {
+      "bytes": 10981,
+      "sha256": "da69ad75118fdace446c2450ec52a3ad71e167759ebd25082bb90e2ddc088aa2",
+      "url": "/api/v1/collected-papers/sushkov-2026-kp-multiplicativity-necessity/files/source?version=1"
+    },
+    "title": "Solving Sushkov's KP coefficient problem beyond the one-row family of Chmutov, Kazarian and Lando",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-23T10:07:12.616189504Z",
+        "revision": "1",
+        "version": 1,
+        "version_label": null
+      }
+    ],
+    "work": "sushkov-2026-kp-multiplicativity-necessity"
+  }
+}

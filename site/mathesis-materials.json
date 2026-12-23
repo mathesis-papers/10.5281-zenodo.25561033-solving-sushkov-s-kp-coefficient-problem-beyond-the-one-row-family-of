@@ -1,0 +1,14 @@
+{
+  "doi": null,
+  "reading": {
+    "en": "https://papers.trureturing.org/10.5281-zenodo.25561033-solving-sushkov-s-kp-coefficient-problem-beyond-the-one-row-family-of/en/",
+    "zh": "https://papers.trureturing.org/10.5281-zenodo.25561033-solving-sushkov-s-kp-coefficient-problem-beyond-the-one-row-family-of/zh/"
+  },
+  "repository_url": "https://github.com/mathesis-papers/10.5281-zenodo.25561033-solving-sushkov-s-kp-coefficient-problem-beyond-the-one-row-family-of",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/10.5281-zenodo.25561033-solving-sushkov-s-kp-coefficient-problem-beyond-the-one-row-family-of/",
+  "slides": [],
+  "version": 1,
+  "visualizations": [],
+  "work": "sushkov-2026-kp-multiplicativity-necessity"
+}

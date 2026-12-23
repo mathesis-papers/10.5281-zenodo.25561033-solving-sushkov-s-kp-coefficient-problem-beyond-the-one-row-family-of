@@ -1,0 +1,115 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:sushkov-2026-kp-multiplicativity-necessity:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "08c4ab6859286ebbfd9c7da5ae2a860fbf4b0b36",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/08c4ab6859286ebbfd9c7da5ae2a860fbf4b0b36/D5/S3/Combinatorics/PerfectMatchings/SushkovKPMultiplicativityRefutation.lean"
+      },
+      "lineage": "collected:sushkov-2026-kp-multiplicativity-necessity:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "sushkov-2026-kp-multiplicativity-necessity",
+      "scope": "in_scope",
+      "statement": "Fix an integer $N\\ge1$, a rational function $H$ regular on\n$N^{-1}\\mathbb Z=\\{k/N:k\\in\\mathbb Z\\}$, and complex class coefficients\n$a_\\nu$ with $a_\\varnothing=1$. For $\\lambda\\vdash n$, put\n$b_\\lambda=\\sum_{\\nu\\vdash n}\\chi^\\lambda(\\nu)a_\\nu/z_\\nu$,\nusing the irreducible character at cycle type $\\nu$ and the centralizer\norder $z_\\nu$. If $H(0)=0$, Sushkov's characteristic\n\\eqref{weights} is $1$. Otherwise put\n\\[\n W=\\min\\{k\\in\\mathbb Z_{>0}:H(k/N)=0\\},\\qquad\n L=\\min\\{k\\in\\mathbb Z_{>0}:H(-k/N)=0\\},\n\\]\nwith $\\min\\varnothing=\\infty$. The characteristic is a KP tau function\nif and only if, for each nonempty partition $\\lambda$ with at most\n$L$ rows and at most $W$ columns,\n\\[\n b_\\lambda=\\det\\bigl(b_{(\\lambda_i-i\\mid\\lambda'_j-j)}\\bigr)_{1\\le i,j\\le d},\n \\qquad d=\\#\\{i:\\lambda_i\\ge i\\},\n\\]\nwhere $\\lambda'$ is the transpose and $(a\\mid b)=(a+1,1^b)$.\nAll hook coordinates and all coordinates outside this rectangle are free.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Solving Sushkov's KP coefficient problem beyond the one-row family of Chmutov, Kazarian and Lando",
+      "toolchain": null,
+      "version": 1,
+      "work": "sushkov-2026-kp-multiplicativity-necessity"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:sushkov-2026-kp-multiplicativity-necessity:1:s2",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "08c4ab6859286ebbfd9c7da5ae2a860fbf4b0b36",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/08c4ab6859286ebbfd9c7da5ae2a860fbf4b0b36/D5/S3/Combinatorics/PerfectMatchings/SushkovKPMultiplicativityRefutation.lean"
+      },
+      "lineage": "collected:sushkov-2026-kp-multiplicativity-necessity:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "sushkov-2026-kp-multiplicativity-necessity",
+      "scope": "in_scope",
+      "statement": "For an integer $N\\ge1$ and $H$ rational without poles on $N^{-1}\\mathbb Z$,\nSushkov's construction gives a KP tau function for every normalized\ncomplex input ($a_\\varnothing=1$) exactly when\n$H(-1/N)H(0)H(1/N)=0$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Solving Sushkov's KP coefficient problem beyond the one-row family of Chmutov, Kazarian and Lando",
+      "toolchain": null,
+      "version": 1,
+      "work": "sushkov-2026-kp-multiplicativity-necessity"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:sushkov-2026-kp-multiplicativity-necessity:1:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "08c4ab6859286ebbfd9c7da5ae2a860fbf4b0b36",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/08c4ab6859286ebbfd9c7da5ae2a860fbf4b0b36/D5/S3/Combinatorics/PerfectMatchings/SushkovKPMultiplicativityRefutation.lean"
+      },
+      "lineage": "collected:sushkov-2026-kp-multiplicativity-necessity:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "sushkov-2026-kp-multiplicativity-necessity",
+      "scope": "in_scope",
+      "statement": "Let $N\\ge1$ be an integer, let $H$ be rational without poles on\n$N^{-1}\\mathbb Z$, and take $a_\\nu=c_{|\\nu|}$ for complex numbers\n$c_n$ with $c_0=1$. Sushkov's characteristic is a KP tau function.\nThe inputs are multiplicative exactly when $c_n=c_1^n$ for all $n\\ge1$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Solving Sushkov's KP coefficient problem beyond the one-row family of Chmutov, Kazarian and Lando",
+      "toolchain": null,
+      "version": 1,
+      "work": "sushkov-2026-kp-multiplicativity-necessity"
+    }
+  ]
+}
